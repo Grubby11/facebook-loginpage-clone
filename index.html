@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+        tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          google: ['"Google Sans"', 'sans-serif'],
+        },
+      },
+    },
+  }
+    </script>
+    <link rel="shortcut icon" href="./consumables/Facebook_Logo_Primary.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="outer-container flex h-screen max-h-screen">
+        <div class="left-inner-container flex flex-col border-r-2 border-gray-300 w-[50%] mt-10 ml-10">
+            <img src="./consumables/Facebook_Logo_Primary.png" alt="" width="60px" height="auto" >
+            <img src="./consumables/mid-one.webp" alt="" width="650px" height="auto">
+
+            <p class="font-google font-bold text-[3rem] text-black" >Explore the things</p>
+
+            <p class="font-google font-bold text-[3rem] text-blue-500 ">you love.</p>
+        </div>
+
+        <div class="right-inner-container flex w-[50%] flex flex-col justify-center align-center text-center">
+            <form action="">
+                <h1 class="ml-35 m-5 text-2xl text-left font-bold">Log in to Facebook</h1>
+
+                <input type="email" name="" id="" placeholder="Email address or mobile number" class="w-[500px] border border-gray-300 rounded-lg p-4 
+                focus:outline-none focus:ring-2 focus:ring-blue-500 
+                focus:border-blue-500 m-3">
+                
+                <input type="password" name="" id="" placeholder="Password" class="w-[500px] border border-gray-300 rounded-lg p-4 
+                focus:outline-none focus:ring-2 focus:ring-blue-500 
+                focus:border-blue-500 m-3">
+
+                
+                <button type="submit" class="bg-blue-600 text-white p-2 rounded-4xl hover:bg-blue-700 w-[400px] m-3 p-4"> Log in</button>
+                
+                <h2 class="m-5">Forgotten password?</h2>
+
+                <button type="button" class="bg-white text-blue-500 font-bold border-2 border-blue-500 rounded-4xl hover:bg-gray-100 w-[400px] m-2 p-3 ">Create new account</button>
+
+
+                
+            </form>
+        </div>
+    </div>
+</body>
+</html>
